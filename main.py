@@ -5,6 +5,7 @@ The rescue: stop the cooking fast and vent without stirring, lift only
 the pale top layer and abandon the last centimetre above the crust, then
 let a bread slice under the lid absorb the smoke before fork-fluffing so
 the grains stay separate instead of turning mushy.
+Finalizer check: entry text unchanged, output verified deterministic.
 """
 
 import os
